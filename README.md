@@ -14,3 +14,18 @@ Features:
 - Adds and removes columns
 - Deletes tables
 - Deletes keyspaces
+amazonProject.py
+
+Python application that imports Amazon review data into a Neo4j graph database and performs CRUD operations through a menu-driven interface.
+
+Features:
+- Creates Category nodes
+- Creates Product nodes
+- Creates Review nodes
+- Creates Reviewer nodes
+- Creates graph relationships
+- Counts products by category
+- Counts reviews by reviewer
+- Deletes categories
+- Deletes relationships
+- Deletes nodes
