@@ -1,4 +1,5 @@
 
+
 amazon_reviews.py
 
 This Python application uses the Cassandra Python driver to import Amazon review data from a JSON dataset into a Cassandra database.
@@ -29,3 +30,11 @@ Features:
 - Deletes categories
 - Deletes relationships
 - Deletes nodes
+=======
+\## assessment\_relationaldb.py
+
+
+
+This Python application creates and manages an SQLite database named EN\_ReviewData.db using CRUD operations. The program imports review data from a JSON file, creates and populates Reviewers, Categories, Products, and Reviews tables, allows user-entered SQL SELECT statements, inserts reviewer records, deletes reviews by category, and allows all tables to be removed through a menu-driven interface.
+
+
